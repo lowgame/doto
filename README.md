@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **doto now lives inside [o](https://github.com/lowgame/o)**, one native menu bar app with clippo, doto, pomo, noto and writo.
+> This repository is archived and no longer updated. o picks up your existing doto data as is. [Download o →](https://github.com/lowgame/o/releases/latest)
+
 <div align="center">
 
 # DOTO
